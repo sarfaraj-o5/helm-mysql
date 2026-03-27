@@ -1,0 +1,20 @@
+image:
+  repository: mysql
+  tags: 5.6
+  pullPolicy: IfNotPresent
+
+nameOverride: ""
+fullnameOverride: ""
+
+serviceAccount:
+  create: false
+  name: 
+
+mysql_root_password: password 
+
+service: 
+  port: 3306
+
+persistentVolumeClaim: mysql-data-disk
+
+resources: {}
